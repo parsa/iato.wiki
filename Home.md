@@ -1,4 +1,4 @@
-Welcome to the IAO wiki!
+Welcome to the IATO wiki!
 
 * <http://www.irisa.fr/caps/projects/ArchiCompil/index_en.html>
 * <https://hal.inria.fr/inria-00071573/document>
